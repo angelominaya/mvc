@@ -1,0 +1,15 @@
+﻿@model mvc.Models.Product
+@{
+    ViewData["Title"] = "Detalles del Producto";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="card mt-3" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text"><strong>ID:</strong> @Model.Id</p>
+        <p class="card-text"><strong>Precio:</strong> @Model.Price.ToString("C")</p>
+        <a class="btn btn-secondary" asp-action="Index">Volver</a>
+    </div>
+</div>
